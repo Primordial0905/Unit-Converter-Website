@@ -1,0 +1,6 @@
+# Go binaries
+*.exe
+*.test
+/bin
+
+converter

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit Converter</title>
+    <link rel="stylesheet" href="/static/style/style.css">
+</head>
+<body>
+    <div class="converter-card">
+        <h2>Unit Converter</h2>
+        
+        <input type="number" id="inputValue" placeholder="Enter amount" value="1">
+        
+        <label for="category">Category:</label>
+        <select id="category" name="category">
+            <option value="length">Length</option>
+            <option value="weight">Weight</option>
+            <option value="temperature">Temperature</option>
+        </select>
+
+        <label for="fromUnit">From:</label>
+        <select id="fromUnit"></select>
+
+        <button type="button" id="swapButton" title ="Swap Units">⇄</button>
+
+        <label for="toUnit">To:</label>
+        <select id="toUnit"></select>
+        
+        <button onclick="doConversion()">Convert</button>
+
+        <div id="result">Result will appear here</div>
+    </div>
+
+    <script src="/static/js/script.js"></script>
+</body>
+</html>
